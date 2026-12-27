@@ -1,0 +1,15 @@
+@'
+# Compiled C++ executables
+*.exe
+*.out
+OS1
+OS2
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+'@ | Set-Content .gitignore
